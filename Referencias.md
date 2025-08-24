@@ -1,0 +1,1 @@
+[1] DANE y MinTIC, “Boletín técnico ENTIC Hogares 2021”; DANE, 28 jul. 2022. [En línea]. Disponible: [Boletín ENTIC hogares 2021](https://www.dane.gov.co/files/investigaciones/boletines/entic/bol_entic_hogares_2021.pdf)  . Estadísticas de TIC en hogares. [Accedido: 23-08-2025].
