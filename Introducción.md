@@ -1,1 +1,3 @@
-Welcome to the Deteccion-de-Deslizamientos wiki!
+Los deslizamientos de tierra representan una de las principales amenazas naturales en Colombia, debido a la combinación de factores geográficos, climáticos y de uso del suelo. Estos eventos no solo ocasionan pérdidas humanas y materiales, sino que también generan impactos económicos y sociales de gran magnitud.\
+\
+Ante esta situación, se hace necesario el desarrollo de soluciones tecnológicas que permitan la detección temprana de condiciones asociadas a la ocurrencia de deslizamientos, como los cambios en la inclinación del terreno y la humedad del suelo. La implementación de sistemas de alerta temprana constituye una herramienta clave para reducir riesgos y facilitar la evacuación preventiva de las comunidades en zonas vulnerables.
