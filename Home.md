@@ -35,3 +35,5 @@
 - Síntesis de los resultados
 - Aportes del sistema desarrollado
 - Perspectivas de mejora y trabajos futuros
+
+## 6. Referencias
