@@ -10,7 +10,7 @@
 * ### 3.2 Arquitectura propuesta
 
 ## 4. Desarrollo teórico modular
-### 4.1 Módulo de acelerómetro y giroscopio
+* ### 4.1 Módulo de acelerómetro y giroscopio
 
 * ### 4.2 Módulo de sensor de vibraciones
 
