@@ -1,0 +1,3 @@
+Nuestra solución consiste en un microcontrolador que junto con sensor acelerómetro y giroscopio, un detector de lluvia y un medidor de humedad en el suelo para poder detectar con antelación los desplazamientos y una alarma con luz led para que las personas cercanas sepan que deben evacuar.
+## Restricciones de diseño
+En la parte económica se identificaron restricciones referentes a los sensores utilizados, aunque eran adecuados para satisfacer las condiciones, la solución podría utilizar algunos más precisos para mejorar la detección y poder dar alarma de manera mas temprana y evitar activaciones de alarmas innecesarias.
