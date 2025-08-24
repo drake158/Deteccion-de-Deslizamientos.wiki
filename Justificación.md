@@ -1,0 +1,3 @@
+## Justificación
+La solución alcanzada se justifica de manera que la solución propuesta es capaz de detectar pequeños movimientos o crecimiento en la inclinación del suelo además de características como humedad de la tierra que son factores determinantes de los deslizamientos y genera una alerta visual y sonora para que las personas que estén en el área evacuen con antelación.
+También no es necesaria su conexión a internet para su uso ya que los datos obtenidos desde el dispositivo pueden ser leídos en el sitio sin necesidad de pasar por un servidor en la nube lo que lo hace efectivo en áreas rurales.
