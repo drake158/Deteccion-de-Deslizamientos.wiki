@@ -1,5 +1,3 @@
-# Índice de la Documentación
-
 ## 1. Introducción
 
 ## 2. Justificación
@@ -22,6 +20,4 @@
 
 ## 5. Conclusiones
 
-## 6. Anexos
-
-## 7. Referencias
+## 6. Referencias
